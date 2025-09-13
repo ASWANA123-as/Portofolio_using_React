@@ -10,7 +10,7 @@ function NavBar() {
         <a href='' className='hover:text-yellow-400'>Home</a>
     </li>
     <li>
-        <a href='' className='hover:text-yellow-400'>About</a>
+        <a href='' className='hover:text-yellow-400'>Abouts</a>
     </li>
     <li>
         <a href='' className='hover:text-yellow-400'>skills</a>
